@@ -1,0 +1,3 @@
+Final train loss: 2.4475
+Final val loss: 4.2042
+Final val perplexity: 66.9642
